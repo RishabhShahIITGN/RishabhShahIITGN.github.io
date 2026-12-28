@@ -133,54 +133,6 @@
             </div>
             
             <div class="project-showcase">
-                <!-- Project: Two-Chamber Aluminum Pin Fin Heat Transfer -->
-                <div class="project-card glass-card">
-                    <div class="project-content">
-                        <div class="project-date">Nov 2026 — Dec 2026</div>
-                        <h3>Depth-Wise Heat Transfer Optimization of a Two-Chamber Aluminum Pin Fin</h3>
-                        <p class="advisor">Course: ME 334 (Heat and Mass Transfer) · Group 3</p>
-                        <p>Conducted an experimental study, 1D conjugate analytical modeling, ANSYS Fluent CHT validation, and Kline–McClintock uncertainty analysis for depth-wise heat transfer through an Al 6082 pin fin spanning two counter-flow forced-convection chambers.</p>
-                        <ul class="impact-list">
-                            <li>Designed and tested a dual-chamber counter-flow acrylic duct apparatus with independent 12 V DC fans, Pitot micromanometer velocity measurement, and K-type thermocouple logging (MAX6675 + Arduino) across a 7-point insertion-depth sweep (25–80 mm).</li>
-                            <li>Built a 1D conjugate fin resistance solver in Python predicting <code>q = 1.263 &plusmn; 0.096 W</code> (&plusmn;7.6%, <code>G = 0.0294 W/K</code>) at <code>d = 61.0 mm</code>, validated against ANSYS Fluent 2026 R1 CHT (<code>q = 1.516 W</code>; +16.7% due to duct blockage and stagnation convection).</li>
-                            <li>Performed Kline–McClintock uncertainty propagation identifying thermocouples (74.2%) and micromanometer &Delta;p (25.8%) as dominant variance drivers, with geometry and conductivity contributing &lt; 0.1%.</li>
-                            <li>Built an interactive web solver and visualizer featuring coupled exposure sliders, &Delta;P &rarr; v conversion, Chart.js plots, KaTeX derivations, and a scaled dynamic SVG apparatus schematic.</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span>ANSYS Fluent</span><span>Python</span><span>Arduino</span><span>Heat Transfer</span><span>Uncertainty Analysis</span><span>HTML/JS</span><span>Chart.js</span><span>KaTeX</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RishabhShahIITGN/HMT_project" target="_blank" class="btn-secondary btn-small">GitHub Code</a>
-                            <a href="https://github.com/RishabhShahIITGN/HMT_project/blob/main/hmt_project.pdf" target="_blank" class="btn-secondary btn-small">View Report</a>
-                            <a href="https://rishabhshahiitgn.github.io/HMT_project/" target="_blank" class="btn-primary btn-small">Live Demo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Ball/Car-and-Beam Control System -->
-                <div class="project-card glass-card">
-                    <div class="project-content">
-                        <div class="project-date">Nov 2026</div>
-                        <h3>Ball/Car-and-Beam Control System: System Identification, Lead Compensator & Hardware Implementation</h3>
-                        <p class="advisor">Course: ES 245 (Control Systems Laboratory) · Ball/Car-and-Beam System</p>
-                        <p>Developed an end-to-end classical control engineering pipeline for a physical ball/car-and-beam balancing system across experimental system identification, frequency-domain stability analysis, lead compensator synthesis, and 50 Hz discrete microcontroller implementation.</p>
-                        <ul class="impact-list">
-                            <li>Derived continuous-time transfer function <code>G(s) = -0.6463 / [s(s + 0.0170)]</code> from 50 Hz experimental chirp actuator-sensor recordings using subspace identification (<code>n4sid</code>) and nonlinear ZOH parameter estimation (79.94% NRMSE fit).</li>
-                            <li>Formulated frequency-domain stability analysis across Root Locus, zoomed Nyquist, and Bode diagrams; diagnosed severe open-loop underdamping (&zeta; = 0.0105, P<sub>m</sub> = 1.21&deg;) causing uncompensated proportional control to fail overshoot (&gt;96%) and settling time specs.</li>
-                            <li>Synthesized continuous-time Lead Compensator <code>C(s) = 4.50(s + 0.05)/(s + 3.50)</code> boosting Phase Margin from 1.21&deg; to 74.63&deg; (+73.4&deg;), achieving settling time T<sub>s</sub> = 2.56 s (&lt; 5 s spec) and percent overshoot OS = 3.28% (&lt; 5% spec).</li>
-                            <li>Discretized to C(z) via Tustin/Bilinear transform at 50 Hz on Arduino Uno with outlier-aware ultrasonic filtering, &plusmn;16&deg; tilt saturation clamping, and zone-based anti-windup integration overcoming mechanical track stiction.</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span>MATLAB</span><span>Arduino C++</span><span>Control Systems</span><span>System Identification (n4sid)</span><span>Lead Compensator</span><span>Root Locus & Nyquist</span><span>Bode Analysis</span><span>Anti-Windup</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RishabhShahIITGN/Control_system" target="_blank" class="btn-secondary btn-small">GitHub Code</a>
-                            <a href="assets/docs/Controls_Report.pdf" target="_blank" class="btn-secondary btn-small">Part-1 Report</a>
-                            <a href="https://youtu.be/fPJmcLcYb88" target="_blank" class="btn-primary btn-small">Demo Video</a>
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Project: The Wire Trace Trial -->
                 <div class="project-card glass-card">
                     <div class="project-content">
@@ -224,6 +176,30 @@
                         <div class="project-links">
                             <a href="https://github.com/RishabhShahIITGN/peg-sorting-OMX" target="_blank" class="btn-secondary btn-small">GitHub Code</a>
                             <a href="https://youtu.be/XiwHk8Va8t8" target="_blank" class="btn-primary btn-small">Demo Video</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: Ball/Car-and-Beam Control System -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-date">Nov 2026</div>
+                        <h3>Ball/Car-and-Beam Control System: System Identification, Lead Compensator & Hardware Implementation</h3>
+                        <p class="advisor">Course: ES 245 (Control Systems Laboratory) · Ball/Car-and-Beam System</p>
+                        <p>Developed an end-to-end classical control engineering pipeline for a physical ball/car-and-beam balancing system across experimental system identification, frequency-domain stability analysis, lead compensator synthesis, and 50 Hz discrete microcontroller implementation.</p>
+                        <ul class="impact-list">
+                            <li>Derived continuous-time transfer function <code>G(s) = -0.6463 / [s(s + 0.0170)]</code> from 50 Hz experimental chirp actuator-sensor recordings using subspace identification (<code>n4sid</code>) and nonlinear ZOH parameter estimation (79.94% NRMSE fit).</li>
+                            <li>Formulated frequency-domain stability analysis across Root Locus, zoomed Nyquist, and Bode diagrams; diagnosed severe open-loop underdamping (&zeta; = 0.0105, P<sub>m</sub> = 1.21&deg;) causing uncompensated proportional control to fail overshoot (&gt;96%) and settling time specs.</li>
+                            <li>Synthesized continuous-time Lead Compensator <code>C(s) = 4.50(s + 0.05)/(s + 3.50)</code> boosting Phase Margin from 1.21&deg; to 74.63&deg; (+73.4&deg;), achieving settling time T<sub>s</sub> = 2.56 s (&lt; 5 s spec) and percent overshoot OS = 3.28% (&lt; 5% spec).</li>
+                            <li>Discretized to C(z) via Tustin/Bilinear transform at 50 Hz on Arduino Uno with outlier-aware ultrasonic filtering, &plusmn;16&deg; tilt saturation clamping, and zone-based anti-windup integration overcoming mechanical track stiction.</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>MATLAB</span><span>Arduino C++</span><span>Control Systems</span><span>System Identification (n4sid)</span><span>Lead Compensator</span><span>Root Locus & Nyquist</span><span>Bode Analysis</span><span>Anti-Windup</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/RishabhShahIITGN/Control_system" target="_blank" class="btn-secondary btn-small">GitHub Code</a>
+                            <a href="assets/docs/Controls_Report.pdf" target="_blank" class="btn-secondary btn-small">Part-1 Report</a>
+                            <a href="https://youtu.be/fPJmcLcYb88" target="_blank" class="btn-primary btn-small">Demo Video</a>
                         </div>
                     </div>
                 </div>
@@ -272,21 +248,26 @@
                     </div>
                 </div>
 
-                <!-- Project 2 -->
+                <!-- Project: Two-Chamber Aluminum Pin Fin Heat Transfer -->
                 <div class="project-card glass-card">
                     <div class="project-content">
-                        <div class="project-date">Oct 2025 — Nov 2025</div>
-                        <h3>Kinematic Analysis of a Crank-Rocker Mechanism</h3>
-                        <p class="advisor">Advisor: Prof. Jayaprakash</p>
-                        <p>Designed and fabricated a low-friction planar four-bar crank-rocker mechanism, and developed a custom MATLAB script to automate theoretical position and velocity analysis using Grashof's Law and vector loop equations.</p>
+                        <div class="project-date">Nov 2026 — Dec 2026</div>
+                        <h3>Depth-Wise Heat Transfer Optimization of a Two-Chamber Aluminum Pin Fin</h3>
+                        <p class="advisor">Course: ME 334 (Heat and Mass Transfer) · Group 3</p>
+                        <p>Conducted an experimental study, 1D conjugate analytical modeling, ANSYS Fluent CHT validation, and Kline–McClintock uncertainty analysis for depth-wise heat transfer through an Al 6082 pin fin spanning two counter-flow forced-convection chambers.</p>
                         <ul class="impact-list">
-                            <li>Validated the theoretical model through experimental video tracking, engineering a Python script to process synchronized position data, apply numerical differentiation, and perform comprehensive error analysis.</li>
+                            <li>Designed and tested a dual-chamber counter-flow acrylic duct apparatus with independent 12 V DC fans, Pitot micromanometer velocity measurement, and K-type thermocouple logging (MAX6675 + Arduino) across a 7-point insertion-depth sweep (25–80 mm).</li>
+                            <li>Built a 1D conjugate fin resistance solver in Python predicting <code>q = 1.263 &plusmn; 0.096 W</code> (&plusmn;7.6%, <code>G = 0.0294 W/K</code>) at <code>d = 61.0 mm</code>, validated against ANSYS Fluent 2026 R1 CHT (<code>q = 1.516 W</code>; +16.7% due to duct blockage and stagnation convection).</li>
+                            <li>Performed Kline–McClintock uncertainty propagation identifying thermocouples (74.2%) and micromanometer &Delta;p (25.8%) as dominant variance drivers, with geometry and conductivity contributing &lt; 0.1%.</li>
+                            <li>Built an interactive web solver and visualizer featuring coupled exposure sliders, &Delta;P &rarr; v conversion, Chart.js plots, KaTeX derivations, and a scaled dynamic SVG apparatus schematic.</li>
                         </ul>
                         <div class="tech-stack">
-                            <span>MATLAB</span><span>Python</span><span>Mechanical Design</span><span>Kinematics</span>
+                            <span>ANSYS Fluent</span><span>Python</span><span>Arduino</span><span>Heat Transfer</span><span>Uncertainty Analysis</span><span>HTML/JS</span><span>Chart.js</span><span>KaTeX</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/RishabhShahIITGN/crank-rocker-mechanism/blob/main/docs/ME206_Project_Report.pdf" target="_blank" class="btn-secondary btn-small">View Report</a>
+                            <a href="https://github.com/RishabhShahIITGN/HMT_project" target="_blank" class="btn-secondary btn-small">GitHub Code</a>
+                            <a href="https://github.com/RishabhShahIITGN/HMT_project/blob/main/hmt_project.pdf" target="_blank" class="btn-secondary btn-small">View Report</a>
+                            <a href="https://rishabhshahiitgn.github.io/HMT_project/" target="_blank" class="btn-primary btn-small">Live Demo</a>
                         </div>
                     </div>
                 </div>
@@ -307,6 +288,25 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/RishabhShahIITGN/Rotating-Water-Sprinkler/blob/main/report/report.pdf" target="_blank" class="btn-secondary btn-small">View Report</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-date">Oct 2025 — Nov 2025</div>
+                        <h3>Kinematic Analysis of a Crank-Rocker Mechanism</h3>
+                        <p class="advisor">Advisor: Prof. Jayaprakash</p>
+                        <p>Designed and fabricated a low-friction planar four-bar crank-rocker mechanism, and developed a custom MATLAB script to automate theoretical position and velocity analysis using Grashof's Law and vector loop equations.</p>
+                        <ul class="impact-list">
+                            <li>Validated the theoretical model through experimental video tracking, engineering a Python script to process synchronized position data, apply numerical differentiation, and perform comprehensive error analysis.</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>MATLAB</span><span>Python</span><span>Mechanical Design</span><span>Kinematics</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/RishabhShahIITGN/crank-rocker-mechanism/blob/main/docs/ME206_Project_Report.pdf" target="_blank" class="btn-secondary btn-small">View Report</a>
                         </div>
                     </div>
                 </div>
