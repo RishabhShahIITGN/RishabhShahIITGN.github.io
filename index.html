@@ -230,18 +230,20 @@
                 <!-- Project 1 -->
                 <div class="project-card glass-card">
                     <div class="project-content">
-                        <div class="project-date">Dec 2025 & Jun 2026 — Jul 2026</div>
+                        <div class="project-date">Dec 2025</div>
                         <h3>Autonomous UR5e Control via Deep RL</h3>
-                        <p>Engineered a custom Gymnasium environment bridging MuJoCo physics to train a 6-DOF UR5e industrial manipulator from scratch using Proximal Policy Optimization (PPO).</p>
+                        <p>Engineered a Gymnasium-compliant MuJoCo environment bridging rigid-body physics to train a 6-DOF UR5e manipulator with Proximal Policy Optimization (PPO), alongside classical inverse kinematics and eye-in-hand perception modules.</p>
                         <ul class="impact-list">
-                            <li>Implemented rigid body dynamics, inverse kinematics using Mocap bodies, and continuous action-space control using Python, NumPy, and Stable-Baselines3.</li>
+                            <li>Achieved a <strong>100% success rate (100/100 episodes)</strong> reaching 5 cm targets in 0.61 s mean sim time (41.65 mm mean min distance) via headless PPO training (300k steps), relative-coordinate observations, and action smoothness penalties.</li>
+                            <li>Benchmarked Weld, Jacobian Pseudo-Inverse, and Damped Least Squares (DLS) IK — reducing steady-state tracking error from 19.81 mm to 0.74 mm while eliminating singularity instabilities on unreachable targets.</li>
+                            <li>Integrated a wrist-mounted eye-in-hand camera in MuJoCo with OpenCV HSV segmentation and image-moment centroid tracking for target localization.</li>
                         </ul>
                         <div class="tech-stack">
-                            <span>MuJoCo</span><span>Python</span><span>PPO</span><span>Stable-Baselines3</span>
+                            <span>MuJoCo</span><span>Python</span><span>Gymnasium</span><span>PPO</span><span>DLS IK</span><span>OpenCV</span><span>Stable-Baselines3</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="btn-secondary btn-small">GitHub</a>
-                            <a href="#" class="btn-primary btn-small">Demo Video</a>
+                            <a href="https://github.com/RishabhShahIITGN/learning-mujoco" target="_blank" class="btn-secondary btn-small">GitHub</a>
+                            <a href="https://github.com/RishabhShahIITGN/learning-mujoco/blob/main/media/ur5_victory.mp4" target="_blank" class="btn-primary btn-small">Demo Video</a>
                         </div>
                     </div>
                 </div>
@@ -349,6 +351,20 @@
             </div>
             <div class="two-col-grid">
                 <div class="achievements-list">
+                    <div class="award-item">
+                        <div class="award-icon">🏅</div>
+                        <div>
+                            <h4>Dean’s List Honoree — 5th Semester</h4>
+                            <p>Recognized on the Dean’s List for Academic Excellence in the 5th Semester at IIT Gandhinagar.</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-icon">🎖️</div>
+                        <div>
+                            <h4>Academic Citation — 4th Semester</h4>
+                            <p>Awarded Academic Citation for Academic Excellence in the 4th Semester at IIT Gandhinagar.</p>
+                        </div>
+                    </div>
                     <div class="award-item">
                         <div class="award-icon">🏆</div>
                         <div>
