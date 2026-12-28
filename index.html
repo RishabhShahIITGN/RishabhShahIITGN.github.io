@@ -133,6 +133,30 @@
             </div>
             
             <div class="project-showcase">
+                <!-- Project: Two-Chamber Aluminum Pin Fin Heat Transfer -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-date">Nov 2026 — Dec 2026</div>
+                        <h3>Depth-Wise Heat Transfer Optimization of a Two-Chamber Aluminum Pin Fin</h3>
+                        <p class="advisor">Course: ME 334 (Heat and Mass Transfer) · Group 3</p>
+                        <p>Conducted an experimental study, 1D conjugate analytical modeling, ANSYS Fluent CHT validation, and Kline–McClintock uncertainty analysis for depth-wise heat transfer through an Al 6082 pin fin spanning two counter-flow forced-convection chambers.</p>
+                        <ul class="impact-list">
+                            <li>Designed and tested a dual-chamber counter-flow acrylic duct apparatus with independent 12 V DC fans, Pitot micromanometer velocity measurement, and K-type thermocouple logging (MAX6675 + Arduino) across a 7-point insertion-depth sweep (25–80 mm).</li>
+                            <li>Built a 1D conjugate fin resistance solver in Python predicting <code>q = 1.263 &plusmn; 0.096 W</code> (&plusmn;7.6%, <code>G = 0.0294 W/K</code>) at <code>d = 61.0 mm</code>, validated against ANSYS Fluent 2026 R1 CHT (<code>q = 1.516 W</code>; +16.7% due to duct blockage and stagnation convection).</li>
+                            <li>Performed Kline–McClintock uncertainty propagation identifying thermocouples (74.2%) and micromanometer &Delta;p (25.8%) as dominant variance drivers, with geometry and conductivity contributing &lt; 0.1%.</li>
+                            <li>Built an interactive web solver and visualizer featuring coupled exposure sliders, &Delta;P &rarr; v conversion, Chart.js plots, KaTeX derivations, and a scaled dynamic SVG apparatus schematic.</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>ANSYS Fluent</span><span>Python</span><span>Arduino</span><span>Heat Transfer</span><span>Uncertainty Analysis</span><span>HTML/JS</span><span>Chart.js</span><span>KaTeX</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/RishabhShahIITGN/HMT_project" target="_blank" class="btn-secondary btn-small">GitHub Code</a>
+                            <a href="https://github.com/RishabhShahIITGN/HMT_project/blob/main/hmt_project.pdf" target="_blank" class="btn-secondary btn-small">View Report</a>
+                            <a href="https://rishabhshahiitgn.github.io/HMT_project/" target="_blank" class="btn-primary btn-small">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Project: Ball/Car-and-Beam Control System -->
                 <div class="project-card glass-card">
                     <div class="project-content">
